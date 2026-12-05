@@ -2,7 +2,7 @@
 
 一个桌面控件，看全你常用的 AI 服务还剩多少额度——不用再装一屏小组件，也不用打开四个 App 逐个查。
 
-![大号预览](assets/preview-large.jpg)
+![大号实机截图](assets/widget-onscreen-large-v2.jpg)
 
 ## 支持的四家
 
@@ -17,21 +17,19 @@
 - 每家独立开关、独立缓存：一家接口失败只灰自己那张卡，其余照常；断网时显示缓存并标注时间
 - DeepSeek 余额的进度条是相对「参考满格」（默认 ¥100，设置页可改）的示意长度，不是剩余率
 
-## 预览（合成图，数据为示例）
+## 实机截图
 
 | 小号 | 中号 |
 |---|---|
-| ![小号](assets/preview-small.jpg) | ![中号](assets/preview-medium.jpg) |
+| ![小号](assets/widget-onscreen-small-v2.jpg) | ![中号](assets/widget-onscreen-medium-v2.jpg) |
 
 | 特大号 |
 |---|
-| ![特大号](assets/preview-xlarge.jpg) |
+| ![特大号](assets/widget-onscreen-xlarge-v2.jpg) |
 
-<!-- 实机截图：待补（后续版本替换为真实桌面截图） -->
 
 ## 安装
 
-1. iPhone 上安装 **Scripting** App（App Store 搜索「Scripting」）
 2. 下载本仓库的 `AIUsage-v1.2.2.scripting`，用 Scripting 打开导入
 3. 打开脚本的设置页，按你用的服务逐家开启，并**由你本人**在对应分段粘贴凭证（每家都带自诊断，粘没粘对当场能看到）
 4. 长按桌面 → 添加小组件 → 选择 Scripting → 选本脚本，挑你要的尺寸
